@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>悬停翻译</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>悬停翻译</h1>
+    <p class="hint">
+      悬停文本，按 <kbd>Option</kbd><br>
+      输入框连敲三下空格，翻成英文
+    </p>
+  </header>
+
+  <div id="list" class="list" role="radiogroup" aria-label="翻译接口"></div>
+
+  <footer>
+    所选接口优先使用，出错仍会自动降级；<kbd>Option</kbd>+<kbd>Shift</kbd> 临时换下一个
+  </footer>
+  <p class="tip">同一段文字只请求一次，结果留在本地复用</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

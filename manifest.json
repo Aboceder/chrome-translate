@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "翻译",
+  "version": "1.4.5",
+  "description": "极致简洁翻译",
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "翻译",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon128.png",
+    "32": "icons/icon128.png",
+    "48": "icons/icon128.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://translate.googleapis.com/*",
+    "https://edge.microsoft.com/*",
+    "https://aidemo.youdao.com/*",
+    "https://clients5.google.com/*",
+    "https://api.mymemory.translated.net/*"
+  ]
+}
